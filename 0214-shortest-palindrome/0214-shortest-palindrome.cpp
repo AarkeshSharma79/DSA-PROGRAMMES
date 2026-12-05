@@ -1,16 +1,37 @@
 class Solution {
 public:
-    string shortestPalindrome(string s) {
-        // give MLE for bigger length of s
-        // due to T.C(n^2) for outer loop run n times and substr TC O(n);
-        string rev=s;
-        reverse(rev.begin(),rev.end());
-        for(int i=0;i<s.length();i++){
-            //if(s.substr(0,s.length()-i)==rev.substr(i)){// mataching of prefix  rev and suffix of s;
-            if(memcmp(s.c_str(),rev.c_str()+i,s.length()-i)==0){// it is compare the memory address of the character;
-                return rev.substr(0,i)+s;
+// using KMP method
+    void computeLPS(string comb,vector<int>& lps){
+        int M=comb.length();
+        int len=0;
+        lps[0]=0; 
+        int i=1;
+        while(i<M){
+            if(comb[i]==comb[len]){
+                len++;
+                lps[i]=len;
+                i++;
+            }
+            else{
+                if(len!=0){
+                    len=lps[len-1];
+                }
+                else{
+                    lps[i]=0;
+                    i++;
+                }
             }
         }
-        return rev+s;
+    }
+    string shortestPalindrome(string s) {
+        string rev=s;
+        reverse(begin(rev),end(rev));
+        string temp=s+"-"+rev;// string look like different due to which - is placed in b/t
+        vector<int>LPS(temp.length(),0);
+        computeLPS(temp,LPS);
+        int lonLPS =LPS[temp.length()-1];
+        string cul=rev.substr(0,s.length()-lonLPS);
+        return cul+s;
+
     }
 };
