@@ -169,6 +169,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3875-construct-uniform-parity-array-i) |
 | [3925-concatenate-array-with-reverse](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3925-concatenate-array-with-reverse) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
+| [4020-elevator-requests-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/4020-elevator-requests-i) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Hash Table
@@ -738,6 +739,7 @@
 | [3726-remove-zeros-in-decimal-representation](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3925-concatenate-array-with-reverse](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3925-concatenate-array-with-reverse) |
 | [3959-check-good-integer](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3959-check-good-integer) |
+| [4020-elevator-requests-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/4020-elevator-requests-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Enumeration
 |  |
