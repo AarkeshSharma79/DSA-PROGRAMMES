@@ -557,6 +557,7 @@
 | [0049-group-anagrams](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0058-length-of-last-word) |
 | [0205-isomorphic-strings](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0205-isomorphic-strings) |
+| [0214-shortest-palindrome](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0214-shortest-palindrome) |
 | [0242-valid-anagram](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0345-reverse-vowels-of-a-string) |
@@ -992,6 +993,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0214-shortest-palindrome) |
 | [0796-rotate-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0796-rotate-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Monotonic Stack
@@ -1075,6 +1077,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0005-longest-palindromic-substring) |
+| [0214-shortest-palindrome](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0214-shortest-palindrome) |
 ## K-D Tree
 |  |
 | ------- |
@@ -1173,4 +1176,20 @@
 |  |
 | ------- |
 | [1395-count-number-of-teams](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1395-count-number-of-teams) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
