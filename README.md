@@ -141,6 +141,7 @@
 | [2798-number-of-employees-who-met-the-target](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2856-minimum-array-length-after-pair-removals](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+| [2942-find-words-containing-character](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2942-find-words-containing-character) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2965-find-missing-and-repeated-values) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -610,6 +611,7 @@
 | [2744-find-maximum-number-of-string-pairs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2833-furthest-point-from-origin](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2833-furthest-point-from-origin) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [2942-find-words-containing-character](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2942-find-words-containing-character) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3110-score-of-a-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3110-score-of-a-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3120-count-the-number-of-special-characters-i) |
