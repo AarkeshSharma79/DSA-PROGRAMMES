@@ -65,6 +65,7 @@
 | [0804-unique-morse-code-words](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0804-unique-morse-code-words) |
 | [0877-stone-game](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0881-boats-to-save-people) |
+| [0944-delete-columns-to-make-sorted](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0944-delete-columns-to-make-sorted) |
 | [0946-validate-stack-sequences](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0946-validate-stack-sequences) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0973-k-closest-points-to-origin](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0973-k-closest-points-to-origin) |
@@ -585,6 +586,7 @@
 | [0856-score-of-parentheses](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0856-score-of-parentheses) |
 | [0899-orderly-queue](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0899-orderly-queue) |
 | [0917-reverse-only-letters](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0917-reverse-only-letters) |
+| [0944-delete-columns-to-make-sorted](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0944-delete-columns-to-make-sorted) |
 | [1002-find-common-characters](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -1203,4 +1205,8 @@
 |  |
 | ------- |
 | [0899-orderly-queue](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0899-orderly-queue) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0944-delete-columns-to-make-sorted](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0944-delete-columns-to-make-sorted) |
 <!---LeetCode Topics End-->
