@@ -254,6 +254,7 @@
 | [2748-number-of-beautiful-pairs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2748-number-of-beautiful-pairs) |
 | [2784-check-if-array-is-good](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2784-check-if-array-is-good) |
 | [2856-minimum-array-length-after-pair-removals](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2856-minimum-array-length-after-pair-removals) |
+| [2947-count-beautiful-substrings-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2947-count-beautiful-substrings-i) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2965-find-missing-and-repeated-values) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -357,6 +358,7 @@
 | [2769-find-the-maximum-achievable-number](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2769-find-the-maximum-achievable-number) |
 | [2843-count-symmetric-integers](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2843-count-symmetric-integers) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [2947-count-beautiful-substrings-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2947-count-beautiful-substrings-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2965-find-missing-and-repeated-values) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
 | [3099-harshad-number](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3099-harshad-number) |
@@ -555,6 +557,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1480-running-sum-of-1d-array) |
 | [2485-find-the-pivot-integer](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2485-find-the-pivot-integer) |
+| [2947-count-beautiful-substrings-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2947-count-beautiful-substrings-i) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## String
 |  |
@@ -631,6 +634,7 @@
 | [2833-furthest-point-from-origin](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2833-furthest-point-from-origin) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2942-find-words-containing-character](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2942-find-words-containing-character) |
+| [2947-count-beautiful-substrings-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2947-count-beautiful-substrings-i) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3110-score-of-a-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3110-score-of-a-string) |
@@ -732,6 +736,7 @@
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2614-prime-in-diagonal](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2614-prime-in-diagonal) |
 | [2748-number-of-beautiful-pairs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2748-number-of-beautiful-pairs) |
+| [2947-count-beautiful-substrings-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2947-count-beautiful-substrings-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Simulation
@@ -779,6 +784,7 @@
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2843-count-symmetric-integers](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2843-count-symmetric-integers) |
+| [2947-count-beautiful-substrings-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2947-count-beautiful-substrings-i) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3483-unique-3-digit-even-numbers) |
