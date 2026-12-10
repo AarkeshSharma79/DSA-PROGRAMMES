@@ -1,17 +1,20 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        
-        if(s=="") return 0;
-        int mxlen=INT_MIN;
-        for(int i=0;i<s.length();i++){
-            vector<int>hash(256,0);
-            for(int j=i;j<s.length();j++){
-                if(hash[s[j]]==1) break;
-                int len=j-i+1;
-                mxlen=max(mxlen,len);
-                hash[s[j]]=1;
+        vector<int>hash(256,-1);
+        int l=0,r=0;
+        int mxlen=0;
+        int n=s.length();
+        while(r<n){
+            if(hash[s[r]]!=-1){
+                if(hash[s[r]]>=l){
+                    l=hash[s[r]]+1;
+                }
             }
+            int len=r-l+1;
+            mxlen=max(len,mxlen);
+            hash[s[r]]=r;
+            r++;
         }
         return mxlen;
     }
