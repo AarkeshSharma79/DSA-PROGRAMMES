@@ -1,16 +1,13 @@
 class Solution {
 public:
     int balancedStringSplit(string s) {
-        int cnt=0;
-        for(int i =0;i<s.length();i++){
-            int cntR=0;
-            int cntL=0;
-            for(int j=i;j<s.length();j++){
-                if(s[j]=='R') cntR++;
-                if(s[j]=='L') cntL++;
-            }
-            if(cntR==cntL) cnt++;
+        int n=(int)s.size();
+        int count=0,ans=0;
+        for(int i=0;i<n;i++){
+            if(s[i]=='L') count++;
+            else if(s[i]=='R') count--;
+            if(count==0) ans++;
         }
-        return cnt;
+        return ans;
     }
 };
