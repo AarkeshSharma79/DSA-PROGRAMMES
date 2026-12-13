@@ -142,6 +142,7 @@
 | [2748-number-of-beautiful-pairs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2748-number-of-beautiful-pairs) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2784-check-if-array-is-good](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2784-check-if-array-is-good) |
+| [2788-split-strings-by-separator](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2788-split-strings-by-separator) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2856-minimum-array-length-after-pair-removals](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2856-minimum-array-length-after-pair-removals) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
@@ -638,6 +639,7 @@
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [2788-split-strings-by-separator](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2788-split-strings-by-separator) |
 | [2833-furthest-point-from-origin](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2833-furthest-point-from-origin) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2942-find-words-containing-character](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2942-find-words-containing-character) |
