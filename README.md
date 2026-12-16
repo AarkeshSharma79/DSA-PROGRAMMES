@@ -9,6 +9,7 @@
 | [0014-longest-common-prefix](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0014-longest-common-prefix) |
 | [0018-4sum](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0018-4sum) |
 | [0035-search-insert-position](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0035-search-insert-position) |
+| [0040-combination-sum-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0048-rotate-image) |
@@ -1082,6 +1083,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0022-generate-parentheses) |
+| [0040-combination-sum-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0040-combination-sum-ii) |
 | [0113-path-sum-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0257-binary-tree-paths) |
 ## Binary Lifting
