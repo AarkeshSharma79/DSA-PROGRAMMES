@@ -1,35 +1,21 @@
-
 class Solution {
 public:
     vector<int> maxSubsequence(vector<int>& nums, int k) {
-        vector<pair<int,int>> v;
-
-        // Store value and original index
-        for(int i = 0; i < nums.size(); i++) {
-            v.push_back({nums[i], i});
+    priority_queue<pair<int,int>,vector<pair<int,int>>,greater<pair<int,int>>>pq;
+        int n = nums.size();
+        for(int i=0;i<n;i++){
+            pq.push({nums[i],i});
+            if(pq.size() > k) pq.pop();
         }
-
-        // Sort in descending order of values
-        sort(v.begin(), v.end(), greater<pair<int,int>>());
-
-        // Select k largest elements
-        vector<pair<int,int>> ans;
-
-        for(int i = 0; i < k; i++) {
-            ans.push_back(v[i]);
+        vector<int>ans;
+        while(!pq.empty()){
+            ans.push_back(pq.top().second);
+            pq.pop();
         }
-
-        // Restore original order
-        sort(ans.begin(), ans.end(),[](pair<int,int> a, pair<int,int> b) {
-                 return a.second < b.second;
-             });
-
-        vector<int> result;
-
-        for(auto p : ans) {
-            result.push_back(p.first);
+        sort(ans.begin(),ans.end());
+        for(int i=0;i<ans.size();i++){
+            ans[i] = nums[ans[i]];
         }
-
-        return result;
+        return ans;
     }
 };
