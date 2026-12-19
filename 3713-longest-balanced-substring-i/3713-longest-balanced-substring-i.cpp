@@ -1,26 +1,27 @@
 class Solution {
 public:
-    bool CheckBalance(vector<int>& freq){
-        int common=0;
-        for(int i=0;i<26;i++){
-            if(freq[i]==0) continue;
-            if(common==0) common=freq[i];
-            else if(freq[i]!=common) return false;
+    int solve(unordered_map<char,int> &mp){
+        int mini = INT_MAX, maxi = 0;
+        for (auto &p : mp) {
+            mini = min(mini, p.second);
+            maxi = max(maxi, p.second);
         }
-        return true;
+        return mini == maxi;
     }
+
     int longestBalanced(string s) {
-        int n=s.length();
-        int mxlen=0;
-        for(int i=0;i<n;i++){
-            vector<int>freq(26,0);
-            for(int j=i;j<n;j++){
-                freq[s[j]-'a']++;
-                if(CheckBalance(freq)){
-                    mxlen=max(mxlen,j-i+1);
+        int n = s.size();
+        int ans = 0;
+        for (int i = 0; i < n; i++) {
+            unordered_map<char,int> mp;  
+            for (int j = i; j < n; j++) {
+                mp[s[j]]++;
+                if (solve(mp)) {
+                    int l = j - i + 1;
+                    ans = max(ans, l);
                 }
             }
         }
-        return mxlen;
+        return ans;
     }
 };
