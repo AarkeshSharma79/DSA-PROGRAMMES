@@ -541,6 +541,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0633-sum-of-square-numbers](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0658-find-k-closest-elements) |
+| [0777-swap-adjacent-in-lr-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0876-middle-of-the-linked-list](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0881-boats-to-save-people) |
 | [0917-reverse-only-letters](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0917-reverse-only-letters) |
@@ -610,6 +611,7 @@
 | [0709-to-lower-case](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0709-to-lower-case) |
 | [0767-reorganize-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0771-jewels-and-stones) |
+| [0777-swap-adjacent-in-lr-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0796-rotate-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0804-unique-morse-code-words) |
 | [0856-score-of-parentheses](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0856-score-of-parentheses) |
