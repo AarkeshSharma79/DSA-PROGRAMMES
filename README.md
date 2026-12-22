@@ -114,6 +114,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -449,6 +450,7 @@
 | [0868-binary-gap](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0868-binary-gap) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2206-divide-array-into-equal-pairs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2206-divide-array-into-equal-pairs) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -810,6 +812,7 @@
 | [1291-sequential-digits](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1291-sequential-digits) |
 | [1925-count-square-sum-triples](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1925-count-square-sum-triples) |
 | [1952-three-divisors](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1952-three-divisors) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2094-finding-3-digit-even-numbers) |
 | [2240-number-of-ways-to-buy-pens-and-pencils](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2240-number-of-ways-to-buy-pens-and-pencils) |
 | [2427-number-of-common-factors](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2427-number-of-common-factors) |
@@ -1109,6 +1112,7 @@
 | [0046-permutations](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0046-permutations) |
 | [0113-path-sum-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0257-binary-tree-paths) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 ## Binary Lifting
 |  |
 | ------- |
