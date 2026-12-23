@@ -1,35 +1,27 @@
-
 class Solution {
 public:
     string customSortString(string order, string s) {
-        string mat = "";
-        string rem = "";
+        unordered_map<char,int> mp;
 
-        // Store characters according to order
-        for(int i = 0; i < order.length(); i++) {
-            for(int j = 0; j < s.length(); j++) {
-                if(order[i] == s[j]) {
-                    mat += s[j];
-                }
-            }
-        }
-
-        // Store remaining characters
         for(int i = 0; i < s.length(); i++) {
-            bool found = false;
+            mp[s[i]]++;
+        }
 
-            for(int j = 0; j < order.length(); j++) {
-                if(s[i] == order[j]) {
-                    found = true;
-                    break;
-                }
-            }
+        string ans = "";
 
-            if(found == false) {
-                rem += s[i];
+        for(int i = 0; i < order.size(); i++) {
+            char ch = order[i];
+
+            if(mp.find(ch) != mp.end()) {
+                ans += string(mp[ch], ch);
+                mp.erase(ch);
             }
         }
 
-        return mat + rem;
+        for(auto it : mp) {
+            ans += string(it.second, it.first);
+        }
+
+        return ans;
     }
 };
