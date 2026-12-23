@@ -495,6 +495,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0973-k-closest-points-to-origin) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1051-height-checker](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1051-height-checker) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1331-rank-transform-of-an-array](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1331-rank-transform-of-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -882,6 +883,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -906,6 +908,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0547-number-of-provinces) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Binary Tree
 |  |
 | ------- |
@@ -933,6 +936,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Linked List
 |  |
 | ------- |
@@ -1139,6 +1143,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
