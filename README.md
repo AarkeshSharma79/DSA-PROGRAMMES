@@ -225,6 +225,7 @@
 | [0692-top-k-frequent-words](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0771-jewels-and-stones) |
+| [0791-custom-sort-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0791-custom-sort-string) |
 | [0804-unique-morse-code-words](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0804-unique-morse-code-words) |
 | [0859-buddy-strings](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -488,6 +489,7 @@
 | [0658-find-k-closest-elements](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0767-reorganize-string) |
+| [0791-custom-sort-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0791-custom-sort-string) |
 | [0881-boats-to-save-people](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0881-boats-to-save-people) |
 | [0899-orderly-queue](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0899-orderly-queue) |
 | [0973-k-closest-points-to-origin](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0973-k-closest-points-to-origin) |
@@ -621,6 +623,7 @@
 | [0767-reorganize-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0771-jewels-and-stones) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0777-swap-adjacent-in-lr-string) |
+| [0791-custom-sort-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0804-unique-morse-code-words) |
 | [0856-score-of-parentheses](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0856-score-of-parentheses) |
