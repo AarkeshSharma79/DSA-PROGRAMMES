@@ -326,6 +326,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0633-sum-of-square-numbers) |
 | [0650-2-keys-keyboard](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0650-2-keys-keyboard) |
+| [0672-bulb-switcher-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0836-rectangle-overlap](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0836-rectangle-overlap) |
@@ -449,6 +450,7 @@
 | [0389-find-the-difference](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0461-hamming-distance) |
 | [0645-set-mismatch](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0868-binary-gap) |
@@ -908,6 +910,7 @@
 | [0472-concatenated-words](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0472-concatenated-words) |
 | [0543-diameter-of-binary-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0672-bulb-switcher-ii) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Binary Tree
@@ -1076,6 +1079,7 @@
 | [0322-coin-change](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0404-sum-of-left-leaves) |
 | [0547-number-of-provinces](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0672-bulb-switcher-ii) |
 ## Graph Theory
 |  |
 | ------- |
