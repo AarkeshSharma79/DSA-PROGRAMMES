@@ -181,6 +181,7 @@
 | [3731-find-missing-elements](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
+| [3842-toggle-light-bulbs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3866-first-unique-even-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3875-construct-uniform-parity-array-i) |
 | [3925-concatenate-array-with-reverse](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3925-concatenate-array-with-reverse) |
@@ -287,6 +288,7 @@
 | [3731-find-missing-elements](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3731-find-missing-elements) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3842-toggle-light-bulbs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3866-first-unique-even-element) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -524,6 +526,7 @@
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3536-maximum-product-of-two-digits](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3842-toggle-light-bulbs) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Two Pointers
 |  |
@@ -814,6 +817,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3701-compute-alternating-sum) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3726-remove-zeros-in-decimal-representation) |
+| [3842-toggle-light-bulbs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3842-toggle-light-bulbs) |
 | [3925-concatenate-array-with-reverse](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3925-concatenate-array-with-reverse) |
 | [3959-check-good-integer](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/3959-check-good-integer) |
 | [4020-elevator-requests-i](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/4020-elevator-requests-i) |
