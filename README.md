@@ -569,6 +569,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0633-sum-of-square-numbers](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0658-find-k-closest-elements) |
+| [0680-valid-palindrome-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0680-valid-palindrome-ii) |
 | [0696-count-binary-substrings](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0696-count-binary-substrings) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0876-middle-of-the-linked-list](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0876-middle-of-the-linked-list) |
@@ -637,6 +638,7 @@
 | [0520-detect-capital](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0520-detect-capital) |
 | [0541-reverse-string-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0680-valid-palindrome-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0680-valid-palindrome-ii) |
 | [0692-top-k-frequent-words](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0692-top-k-frequent-words) |
 | [0696-count-binary-substrings](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0696-count-binary-substrings) |
 | [0709-to-lower-case](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0709-to-lower-case) |
@@ -994,6 +996,7 @@
 | [0045-jump-game-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0045-jump-game-ii) |
 | [0409-longest-palindrome](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0409-longest-palindrome) |
 | [0561-array-partition](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0561-array-partition) |
+| [0680-valid-palindrome-ii](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0680-valid-palindrome-ii) |
 | [0767-reorganize-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0767-reorganize-string) |
 | [0881-boats-to-save-people](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0881-boats-to-save-people) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1005-maximize-sum-of-array-after-k-negations) |
