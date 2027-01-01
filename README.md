@@ -1359,4 +1359,8 @@
 | ------- |
 | [0278-first-bad-version](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0374-guess-number-higher-or-lower) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
