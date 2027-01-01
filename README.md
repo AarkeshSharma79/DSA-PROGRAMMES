@@ -1362,5 +1362,6 @@
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0176-second-highest-salary) |
 | [0182-duplicate-emails](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
