@@ -687,6 +687,7 @@
 | [2085-count-common-words-with-one-occurrence](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2390-removing-stars-from-a-string](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2390-removing-stars-from-a-string) |
@@ -854,6 +855,7 @@
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2094-finding-3-digit-even-numbers) |
 | [2240-number-of-ways-to-buy-pens-and-pencils](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2240-number-of-ways-to-buy-pens-and-pencils) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2427-number-of-common-factors](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2427-number-of-common-factors) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
@@ -1012,6 +1014,7 @@
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2139-minimum-moves-to-reach-target-score](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2139-minimum-moves-to-reach-target-score) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2576-find-the-maximum-number-of-marked-indices](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/2576-find-the-maximum-number-of-marked-indices) |
