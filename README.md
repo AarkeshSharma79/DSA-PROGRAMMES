@@ -1369,4 +1369,5 @@
 | ------- |
 | [0176-second-highest-salary](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0176-second-highest-salary) |
 | [0182-duplicate-emails](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0182-duplicate-emails) |
+| [0596-classes-with-at-least-5-students](https://github.com/AarkeshSharma79/DSA-PROGRAMMES/tree/master/0596-classes-with-at-least-5-students) |
 <!---LeetCode Topics End-->
